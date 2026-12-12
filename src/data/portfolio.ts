@@ -1,17 +1,17 @@
 import type {L, LList} from "../i18n";
 
-/* ════════════════════════════════════════════════════════════════════
- *  CONTENIDO DEL PORTFOLIO — todo el texto del sitio vive aquí.
- *  Cada campo bilingüe tiene la forma { es: "...", en: "..." }.
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+ *  CONTENIDO DEL PORTFOLIO â€” todo el texto del sitio vive aquÃ­.
+ *  Cada campo bilingÃ¼e tiene la forma { es: "...", en: "..." }.
  *
  *  Busca los comentarios "TODO" para encontrar lo que queda por rellenar.
- * ════════════════════════════════════════════════════════════════════ */
+ * â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 
 export type NavItem = { id: string; label: L };
 
 export type SkillSubgroup = {
     label: L;
-    /** Los nombres de tecnologías no se traducen. */
+    /** Los nombres de tecnologÃ­as no se traducen. */
     items: string[];
 };
 
@@ -20,11 +20,11 @@ export type SkillGroup = {
     index: string;
     title: L;
     blurb: L;
-    /** Lista plana de tecnologías. Se ignora cuando el grupo define `subgroups`. */
+    /** Lista plana de tecnologÃ­as. Se ignora cuando el grupo define `subgroups`. */
     items?: string[];
     /** Desglose etiquetado; se dibuja en lugar de `items`. */
     subgroups?: SkillSubgroup[];
-    /** Se renderiza como banda de ancho completo sobre el resto de la cuadrícula. */
+    /** Se renderiza como banda de ancho completo sobre el resto de la cuadrÃ­cula. */
     featured?: boolean;
 };
 
@@ -60,14 +60,14 @@ export type EducationEntry = {
 };
 
 /* ------------------------------------------------------------------ *
- *  Navegación
+ *  NavegaciÃ³n
  * ------------------------------------------------------------------ */
 export const navItems: NavItem[] = [
-    {id: "sobre-mi", label: {es: "Sobre mí", en: "About"}},
+    {id: "sobre-mi", label: {es: "Sobre mÃ­", en: "About"}},
     {id: "habilidades", label: {es: "Habilidades", en: "Skills"}},
     {id: "experiencia", label: {es: "Experiencia", en: "Experience"}},
     {id: "proyectos", label: {es: "Proyectos", en: "Projects"}},
-    {id: "formacion", label: {es: "Formación", en: "Education"}},
+    {id: "formacion", label: {es: "FormaciÃ³n", en: "Education"}},
     {id: "contacto", label: {es: "Contacto", en: "Contact"}},
 ];
 
@@ -78,11 +78,11 @@ export const hero = {
     role: {es: "Desarrollador de Software", en: "Software Developer"} satisfies L,
     roleAlt: {es: "Desarrollador Full-Stack", en: "Full-Stack Developer"} satisfies L,
     headline: {
-        es: "Desarrollo software a medida, sólido y mantenible, listo para producción.",
-        en: "I build custom software — solid, maintainable, and ready for production.",
+        es: "Desarrollo software a medida, sÃ³lido y mantenible, listo para producciÃ³n.",
+        en: "I build custom software â€” solid, maintainable, and ready for production.",
     } satisfies L,
     tagline: {
-        es: "Trabajo con clientes y equipos para acotar bien el alcance antes de escribir código, y cuido la claridad y el mantenimiento tanto como el resultado. Comunicación directa, entregas por etapas y cada decisión técnica explicada.",
+        es: "Trabajo con clientes y equipos para acotar bien el alcance antes de escribir cÃ³digo, y cuido la claridad y el mantenimiento tanto como el resultado. ComunicaciÃ³n directa, entregas por etapas y cada decisiÃ³n tÃ©cnica explicada.",
         en: "I work with clients and teams to scope things properly before writing code, and I care about clarity and maintainability as much as about the outcome. Direct communication, staged delivery, and every technical decision explained.",
     } satisfies L,
     availability: {
@@ -95,7 +95,7 @@ export const hero = {
 };
 
 /* ------------------------------------------------------------------ *
- *  Cinta de tecnologías (marquee)
+ *  Cinta de tecnologÃ­as (marquee)
  * ------------------------------------------------------------------ */
 export const tickerItems: string[] = [
     "TypeScript",
@@ -116,24 +116,24 @@ export const tickerItems: string[] = [
 ];
 
 /* ------------------------------------------------------------------ *
- *  Sobre mí
+ *  Sobre mÃ­
  * ------------------------------------------------------------------ */
 export const about = {
-    eyebrow: {es: "Sobre mí", en: "About me"} satisfies L,
+    eyebrow: {es: "Sobre mÃ­", en: "About me"} satisfies L,
     title: {
         es: "Convierto ideas en software que funciona.",
         en: "I turn ideas into software that works.",
     } satisfies L,
     paragraphs: {
         es: [
-            "Soy Samuel Salazar, Desarrollador de Software graduado de Ingeniería Informática en la Universidad de Holguín «Oscar Lucero Moya». Como desarrollador full-stack abarco el ciclo completo de un proyecto: entender el problema, modelar los datos, construir la solución y dejarla desplegada y funcionando, sea cual sea su tipo.",
-            "Tengo experiencia con una amplia variedad de tecnologías y me desenvuelvo con la misma soltura en cualquier parte del stack: elijo la herramienta que mejor encaja en cada caso y la sostengo de principio a fin.",
-            "Mi trabajo es materializar lo que imaginas: convertir tu idea en un producto real, funcional y listo para crecer. Cuéntame tu proyecto —o tu sueño— y lo llevo del papel a la pantalla.",
+            "Soy Samuel Salazar, Desarrollador de Software graduado de IngenierÃ­a InformÃ¡tica en la Universidad de HolguÃ­n Â«Oscar Lucero MoyaÂ». Como desarrollador full-stack abarco el ciclo completo de un proyecto: entender el problema, modelar los datos, construir la soluciÃ³n y dejarla desplegada y funcionando, sea cual sea su tipo.",
+            "Tengo experiencia con una amplia variedad de tecnologÃ­as y me desenvuelvo con la misma soltura en cualquier parte del stack: elijo la herramienta que mejor encaja en cada caso y la sostengo de principio a fin.",
+            "Mi trabajo es materializar lo que imaginas: convertir tu idea en un producto real, funcional y listo para crecer. CuÃ©ntame tu proyecto â€”o tu sueÃ±oâ€” y lo llevo del papel a la pantalla.",
         ],
         en: [
-            "I'm Samuel Salazar, a Software Developer with a degree in Computer Engineering from Universidad de Holguín «Oscar Lucero Moya». As a full-stack developer I cover a project's whole lifecycle: understanding the problem, modelling the data, building the solution, and shipping it running — whatever kind of project it is.",
+            "I'm Samuel Salazar, a Software Developer with a degree in Computer Engineering from Universidad de HolguÃ­n Â«Oscar Lucero MoyaÂ». As a full-stack developer I cover a project's whole lifecycle: understanding the problem, modelling the data, building the solution, and shipping it running â€” whatever kind of project it is.",
             "I have experience with a wide range of technologies and I'm equally comfortable anywhere in the stack: I pick the tool that fits each case best and I own it from start to finish.",
-            "My job is to materialise what you imagine: turning your idea into a real, working product that is ready to grow. Tell me about your project — or your dream — and I'll take it from paper to screen.",
+            "My job is to materialise what you imagine: turning your idea into a real, working product that is ready to grow. Tell me about your project â€” or your dream â€” and I'll take it from paper to screen.",
         ],
     } satisfies LList,
     quote: {
@@ -143,27 +143,27 @@ export const about = {
     quoteAuthor: {
         name: "Alan Kay",
         role: {
-            es: "Científico de la computación · 1971",
-            en: "Computer scientist · 1971",
+            es: "CientÃ­fico de la computaciÃ³n Â· 1971",
+            en: "Computer scientist Â· 1971",
         } satisfies L,
     },
     stats: [
         {
             value: "Full-Stack",
-            label: {es: "Web · Backend · Móvil", en: "Web · Backend · Mobile"} satisfies L,
+            label: {es: "Web Â· Backend Â· MÃ³vil", en: "Web Â· Backend Â· Mobile"} satisfies L,
         },
         {
             value: "B1",
             label: {
-                es: "Inglés certificado por la universidad",
+                es: "InglÃ©s certificado por la universidad",
                 en: "English certified by the university",
             } satisfies L,
         },
         {
             value: "Ing.",
             label: {
-                es: "Ingeniería Informática, UHo «Oscar Lucero Moya»",
-                en: "Computer Engineering, UHo «Oscar Lucero Moya»",
+                es: "IngenierÃ­a InformÃ¡tica, UHo Â«Oscar Lucero MoyaÂ»",
+                en: "Computer Engineering, UHo Â«Oscar Lucero MoyaÂ»",
             } satisfies L,
         },
     ],
@@ -171,14 +171,14 @@ export const about = {
 
 /* ------------------------------------------------------------------ *
  *  Habilidades
- *  TODO: borra las tecnologías que no uses y añade las que falten.
+ *  TODO: borra las tecnologÃ­as que no uses y aÃ±ade las que falten.
  * ------------------------------------------------------------------ */
 export const skills = {
     eyebrow: {es: "Habilidades", en: "Skills"} satisfies L,
-    title: {es: "Con qué trabajo", en: "What I work with"} satisfies L,
+    title: {es: "Stack tÃ©cnico", en: "Technical stack"} satisfies L,
     description: {
-        es: "Un stack centrado en producto: interfaces que se sienten rápidas, APIs que aguantan y datos bien modelados.",
-        en: "A product-focused stack: interfaces that feel fast, APIs that hold up, and data that's properly modelled.",
+        es: "Lenguajes, frameworks y herramientas organizados por Ã¡rea de trabajo.",
+        en: "Languages, frameworks and tools organized by area of work.",
     } satisfies L,
     groups: [
         {
@@ -186,26 +186,18 @@ export const skills = {
             index: "01",
             title: {es: "Lenguajes y frameworks", en: "Languages & frameworks"},
             blurb: {
-                es: "El inventario base: los lenguajes que manejo y el framework con el que ataco cada uno.",
-                en: "The base inventory: the languages I work in and the framework I reach for with each one.",
+                es: "TecnologÃ­as principales para desarrollar aplicaciones web, backend y mÃ³viles.",
+                en: "Core technologies for building web, backend and mobile applications.",
             },
             featured: true,
             subgroups: [
                 {
                     label: {es: "Lenguajes", en: "Languages"},
-                    items: ["Java", "Python", "Kotlin", "TypeScript", "JavaScript", "SQL"],
+                    items: ["TypeScript", "JavaScript", "Python", "Java", "Kotlin", "SQL"],
                 },
                 {
-                    label: {es: "Frameworks y librerías", en: "Frameworks & libraries"},
-                    items: [
-                        "Spring Boot",
-                        "Django",
-                        "Django REST Framework",
-                        "NestJS",
-                        "Express",
-                        "React",
-                        "Jetpack Compose",
-                    ],
+                    label: {es: "Frameworks y librerÃ­as", en: "Frameworks & libraries"},
+                    items: ["React", "NestJS", "Express", "Django", "Django REST Framework", "Spring Boot", "Jetpack Compose"],
                 },
             ],
         },
@@ -214,79 +206,48 @@ export const skills = {
             index: "02",
             title: {es: "Frontend", en: "Frontend"},
             blurb: {
-                es: "Interfaces reactivas, accesibles y con animación medida.",
-                en: "Reactive, accessible interfaces with measured motion.",
+                es: "Interfaces modernas, adaptables y accesibles.",
+                en: "Modern, responsive and accessible interfaces.",
             },
-            items: [
-                "React",
-                "Tailwind CSS",
-                "MUI",
-                "HTML5",
-                "CSS3",
-                "Vite",
-                "Diseño responsive",
-                "Accesibilidad web",
-            ],
+            items: ["React", "HTML5", "CSS3", "Tailwind CSS", "MUI", "Vite", "DiseÃ±o responsive", "Accesibilidad web"],
         },
         {
             id: "backend",
             index: "03",
-            title: {es: "Backend", en: "Backend"},
+            title: {es: "Backend y APIs", en: "Backend & APIs"},
             blurb: {
-                es: "APIs REST, autenticación y lógica de negocio en el servidor.",
-                en: "REST APIs, authentication and server-side business logic.",
+                es: "Servicios, integraciÃ³n de sistemas y lÃ³gica de negocio.",
+                en: "Services, system integration and business logic.",
             },
-            items: [
-                "APIs REST",
-                "Autenticación y JWT",
-                "Django",
-                "NestJS",
-                "Express",
-                "ORMs",
-                "Arquitectura en capas",
-            ],
+            items: ["APIs REST", "AutenticaciÃ³n y JWT", "Django", "NestJS", "Express", "ORMs", "Arquitectura en capas"],
         },
         {
             id: "datos",
             index: "04",
-            title: {es: "Bases de datos", en: "Databases"},
+            title: {es: "Datos", en: "Data"},
             blurb: {
-                es: "Modelado relacional, consultas eficientes y migraciones limpias.",
-                en: "Relational modelling, efficient queries and clean migrations.",
+                es: "DiseÃ±o y gestiÃ³n de bases de datos relacionales.",
+                en: "Design and management of relational databases.",
             },
-            items: [
-                "PostgreSQL",
-                "MySQL",
-                "SQLite",
-                "Modelado relacional",
-                "Optimización de consultas",
-                "Migraciones",
-            ],
+            items: ["PostgreSQL", "MySQL", "SQLite", "Modelado relacional", "OptimizaciÃ³n de consultas", "Migraciones"],
         },
         {
             id: "movil",
             index: "05",
-            title: {es: "Móvil", en: "Mobile"},
+            title: {es: "Desarrollo mÃ³vil", en: "Mobile development"},
             blurb: {
                 es: "Aplicaciones Android nativas con Kotlin.",
                 en: "Native Android applications with Kotlin.",
             },
-            items: [
-                "Android SDK",
-                "Jetpack Compose",
-                "MVVM",
-                "Retrofit",
-                "Room",
-                "Material Design",
-            ],
+            items: ["Android SDK", "Jetpack Compose", "MVVM", "Retrofit", "Room", "Material Design"],
         },
         {
             id: "herramientas",
             index: "06",
-            title: {es: "Herramientas", en: "Tooling"},
+            title: {es: "Herramientas y entrega", en: "Tooling & delivery"},
             blurb: {
-                es: "Lo que uso para versionar, probar y desplegar.",
-                en: "What I use to version, test and ship.",
+                es: "Herramientas para control de versiones, desarrollo y despliegue.",
+                en: "Tools for version control, development and deployment.",
             },
             items: ["Git", "GitHub", "Linux", "Docker", "Bun", "Postman", "Vercel"],
         },
@@ -300,221 +261,200 @@ export const skills = {
  * ------------------------------------------------------------------ */
 export const experience = {
     eyebrow: {es: "Experiencia", en: "Experience"} satisfies L,
-    title: {es: "Dónde he construido", en: "Where I've built"} satisfies L,
+    title: {es: "Experiencia profesional", en: "Professional experience"} satisfies L,
     description: {
-        es: "Trayectoria profesional y proyectos en los que he participado.",
-        en: "Professional track record and the projects I've taken part in.",
+        es: "Experiencia en empresas de tecnologÃ­a y proyecto de tesis de grado.",
+        en: "Experience across technology companies and a degree thesis project.",
     } satisfies L,
     entries: [
         {
-            id: "exp-1",
-            role: {es: "Desarrollador Full-Stack", en: "Full-Stack Developer"},
-            company: "Empresa pendiente de confirmar",
-            period: {es: "20XX — Actualidad", en: "20XX — Present"},
+            id: "exp-thesis",
+            role: {es: "Tesis de grado Â· IngenierÃ­a InformÃ¡tica", en: "Degree thesis Â· Computer Engineering"},
+            company: "Etecsa",
+            period: {es: "2025 â€” 2026", en: "2025 â€” 2026"},
             summary: {
-                es: "Desarrollo de aplicaciones web de extremo a extremo, desde el modelado de datos hasta la interfaz final.",
-                en: "End-to-end web application development, from data modelling through to the final interface.",
+                es: "Desarrollo del proyecto de tesis de grado para completar la carrera de IngenierÃ­a InformÃ¡tica.",
+                en: "Degree thesis project completed as part of the Computer Engineering program.",
             },
-            highlights: {
-                es: [
-                    "Diseñé y mantuve APIs REST con Django y PostgreSQL.",
-                    "Construí interfaces en React y TypeScript optimizadas para móvil.",
-                    "Reduje los tiempos de carga mediante consultas y renderizado más eficientes.",
-                ],
-                en: [
-                    "Designed and maintained REST APIs with Django and PostgreSQL.",
-                    "Built React and TypeScript interfaces optimised for mobile.",
-                    "Reduced load times through more efficient queries and rendering.",
-                ],
-            },
-            stack: ["Python", "Django", "React", "TypeScript", "PostgreSQL"],
+            highlights: {es: [], en: []},
+            stack: [],
         },
         {
-            id: "exp-2",
-            role: {es: "Desarrollador Android", en: "Android Developer"},
-            company: "Proyecto por confirmar",
-            period: {es: "20XX — 20XX", en: "20XX — 20XX"},
+            id: "exp-insolitapps",
+            role: {es: "Desarrollador de software", en: "Software Developer"},
+            company: "InsolitApps",
+            period: {es: "2026", en: "2026"},
             summary: {
-                es: "Aplicación Android nativa consumiendo servicios REST, con arquitectura MVVM.",
-                en: "Native Android application consuming REST services, with an MVVM architecture.",
+                es: "Experiencia profesional en InsolitApps.",
+                en: "Professional experience at InsolitApps.",
             },
-            highlights: {
-                es: [
-                    "Implementé la interfaz y la capa de red de la aplicación.",
-                    "Integré la app con un backend Django existente.",
-                    "Trabajé en la publicación de la aplicación en Play Store.",
-                ],
-                en: [
-                    "Implemented the app's interface and network layer.",
-                    "Integrated the app with an existing Django backend.",
-                    "Worked on publishing the application to the Play Store.",
-                ],
-            },
-            stack: ["Kotlin", "Android", "MVVM", "REST"],
+            highlights: {es: [], en: []},
+            stack: [],
         },
         {
-            id: "exp-3",
-            role: {es: "Desarrollador Web", en: "Web Developer"},
-            company: "Proyecto por confirmar",
-            period: {es: "20XX — 20XX", en: "20XX — 20XX"},
+            id: "exp-sifizsoft",
+            role: {es: "Desarrollador de software", en: "Software Developer"},
+            company: "SifizSoft S.A",
+            period: {es: "2024", en: "2024"},
             summary: {
-                es: "Sitios y sistemas web a medida para clientes, con soporte y mantenimiento continuo.",
-                en: "Bespoke websites and web systems for clients, with ongoing support and maintenance.",
+                es: "Experiencia profesional en SifizSoft S.A.",
+                en: "Professional experience at SifizSoft S.A.",
             },
-            highlights: {
-                es: [
-                    "Levanté el frontend y la lógica de negocio desde cero.",
-                    "Gestioné la base de datos y los despliegues.",
-                    "Acompañé al cliente desde el requerimiento hasta la puesta en marcha.",
-                ],
-                en: [
-                    "Stood up the frontend and business logic from scratch.",
-                    "Managed the database and deployments.",
-                    "Supported the client from requirement gathering to go-live.",
-                ],
+            highlights: {es: [], en: []},
+            stack: [],
+        },
+        {
+            id: "exp-etecsa-2021",
+            role: {es: "Experiencia profesional", en: "Professional experience"},
+            company: "Etecsa",
+            period: {es: "2021", en: "2021"},
+            summary: {
+                es: "Experiencia en Etecsa.",
+                en: "Experience at Etecsa.",
             },
-            stack: ["JavaScript", "MySQL", "HTML5", "CSS3"],
+            highlights: {es: [], en: []},
+            stack: [],
         },
     ] satisfies ExperienceEntry[],
 };
 
 /* ------------------------------------------------------------------ *
  *  Proyectos
- *  TODO: sustituye por tus proyectos reales y añade los enlaces.
+ *  TODO: sustituye por tus proyectos reales y aÃ±ade los enlaces.
  * ------------------------------------------------------------------ */
 export const projects = {
     eyebrow: {es: "Proyectos", en: "Projects"} satisfies L,
-    title: {es: "Cosas que he construido", en: "Things I've built"} satisfies L,
+    title: {es: "Proyectos destacados", en: "Selected projects"} satisfies L,
     description: {
-        es: "Una selección de trabajos personales y profesionales.",
-        en: "A selection of personal and professional work.",
+        es: "Una selecciÃ³n de proyectos pÃºblicos que muestra distintas Ã¡reas de desarrollo.",
+        en: "A selection of public projects across different areas of software development.",
     } satisfies L,
-    viewRepo: {es: "Ver código", en: "View code"} satisfies L,
+    viewRepo: {es: "Ver cÃ³digo", en: "View code"} satisfies L,
     viewDemo: {es: "Ver demo", en: "View demo"} satisfies L,
-    repoPending: {es: "Repositorio próximamente", en: "Repository coming soon"} satisfies L,
+    repoPending: {es: "Repositorio prÃ³ximamente", en: "Repository coming soon"} satisfies L,
     entries: [
         {
             id: "proj-obey",
             index: "01",
             name: "Obey",
             tagline: {
-                es: "CLI de IA que traduce lenguaje natural a comandos del shell que estás usando.",
-                en: "AI CLI that turns natural language into commands for the shell you're using.",
+                es: "CLI de IA que convierte lenguaje natural en comandos de terminal.",
+                en: "AI CLI that turns natural language into terminal commands.",
             },
             description: {
-                es: "Asistente de terminal escrito en TypeScript y sin dependencias en tiempo de ejecución. Detecta el shell desde el que se invoca —bash, zsh, fish, nushell, PowerShell o cmd.exe— y le pide al modelo un plan en JSON con los comandos, una explicación y un nivel de riesgo. Muestra el plan, pide confirmación, ejecuta el script y, si falla, le devuelve el error al modelo para que se corrija solo. Publicado en npm como obey-cli.",
-                en: "Terminal assistant written in TypeScript with no runtime dependencies. It detects the shell it was invoked from —bash, zsh, fish, nushell, PowerShell or cmd.exe— and asks the model for a JSON plan with the commands, an explanation and a risk level. It shows the plan, asks for confirmation, runs the script and, on failure, feeds the error back to the model so it can correct itself. Published on npm as obey-cli.",
+                es: "Asistente de terminal desarrollado principalmente con TypeScript y JavaScript.",
+                en: "Terminal assistant developed primarily with TypeScript and JavaScript.",
             },
-            stack: ["TypeScript", "Node.js", "LLM", "CLI"],
+            stack: ["TypeScript", "JavaScript", "Node.js"],
             year: "2026",
             repo: "https://github.com/StinsonSamuel02/Obey",
             demo: null,
         },
         {
-            id: "proj-portfolio",
+            id: "proj-yulishop",
             index: "02",
-            name: "Portfolio personal",
+            name: "YuliShop",
             tagline: {
-                es: "Este mismo sitio: React, TypeScript y Tailwind, desplegado en Vercel.",
-                en: "This very site: React, TypeScript and Tailwind, deployed on Vercel.",
+                es: "Tienda en lÃ­nea desarrollada con TypeScript y desplegada en Vercel.",
+                en: "Online shop built with TypeScript and deployed on Vercel.",
             },
             description: {
-                es: "Sitio bilingüe con cambio de idioma en tiempo real, animaciones basadas en scroll y un sistema de diseño propio construido con tokens de Tailwind CSS v4. El contenido está separado del código para poder editarlo sin tocar componentes.",
-                en: "Bilingual site with real-time language switching, scroll-driven animations and a bespoke design system built on Tailwind CSS v4 tokens. Content is kept separate from code so it can be edited without touching components.",
+                es: "AplicaciÃ³n web de comercio electrÃ³nico con demo pÃºblica.",
+                en: "E-commerce web application with a public demo.",
             },
-            stack: ["React", "TypeScript", "Tailwind CSS", "Vite", "Motion"],
-            year: "2025",
-            repo: "https://github.com/StinsonSamuel02",
-            demo: null,
+            stack: ["TypeScript", "JavaScript", "HTML", "CSS"],
+            year: "2026",
+            repo: "https://github.com/StinsonSamuel02/YuliShop",
+            demo: "https://yulishop.vercel.app",
         },
         {
-            id: "proj-1",
+            id: "proj-server-monitoring",
             index: "03",
-            name: "Proyecto por confirmar",
+            name: "Server Monitoring Platform",
             tagline: {
-                es: "Aplicación web con Django y PostgreSQL.",
-                en: "Web application with Django and PostgreSQL.",
+                es: "Plataforma de monitorizaciÃ³n de servidores creada con Reflex.",
+                en: "Server monitoring platform built with Reflex.",
             },
             description: {
-                es: "Plataforma con autenticación de usuarios, panel de administración y API REST consumida por un frontend en React. Incluye roles y permisos, exportación de datos y despliegue automatizado.",
-                en: "Platform with user authentication, an admin panel and a REST API consumed by a React frontend. Includes roles and permissions, data export and automated deployment.",
+                es: "AplicaciÃ³n Python enfocada en la monitorizaciÃ³n de servidores.",
+                en: "Python application focused on server monitoring.",
             },
-            stack: ["Django", "Python", "PostgreSQL", "React"],
-            year: "2024",
-            repo: null,
+            stack: ["Python", "Reflex"],
+            year: "2025",
+            repo: "https://github.com/StinsonSamuel02/Server-Monitoring-Platform",
             demo: null,
         },
         {
-            id: "proj-2",
+            id: "proj-portfolio",
             index: "04",
-            name: "Proyecto por confirmar",
+            name: "SamuelStinson",
             tagline: {
-                es: "Aplicación Android nativa en Kotlin.",
-                en: "Native Android application in Kotlin.",
+                es: "Portfolio personal bilingÃ¼e, construido con TypeScript y desplegado en Vercel.",
+                en: "Bilingual personal portfolio, built with TypeScript and deployed on Vercel.",
             },
             description: {
-                es: "App móvil conectada a un backend propio, con caché local, modo offline y sincronización en segundo plano. Arquitectura MVVM y navegación por componentes.",
-                en: "Mobile app connected to its own backend, with local cache, offline mode and background sync. MVVM architecture and component-based navigation.",
+                es: "Sitio personal con proyectos, experiencia y tecnologÃ­as. Demo pÃºblica disponible.",
+                en: "Personal site featuring projects, experience and technologies. Public demo available.",
             },
-            stack: ["Kotlin", "Android", "MySQL", "REST"],
-            year: "2024",
-            repo: null,
-            demo: null,
+            stack: ["TypeScript", "React", "Vite", "Tailwind CSS"],
+            year: "2026",
+            repo: "https://github.com/StinsonSamuel02/SamuelStinson",
+            demo: "https://samuel-stinson.vercel.app",
         },
     ] satisfies ProjectEntry[],
 };
 
 /* ------------------------------------------------------------------ *
- *  Formación, idiomas y certificaciones
+ *  FormaciÃ³n, idiomas y certificaciones
  * ------------------------------------------------------------------ */
 export const education = {
-    eyebrow: {es: "Formación", en: "Education"} satisfies L,
+    eyebrow: {es: "FormaciÃ³n", en: "Education"} satisfies L,
     title: {es: "Estudios y credenciales", en: "Studies and credentials"} satisfies L,
     description: {
-        es: "Formación académica, idiomas y certificaciones.",
+        es: "FormaciÃ³n acadÃ©mica, idiomas y certificaciones.",
         en: "Academic background, languages and certifications.",
     } satisfies L,
     entries: [
         {
             id: "degree",
-            degree: {es: "Ingeniería Informática", en: "Computer Engineering"},
-            school: "Universidad de Holguín «Oscar Lucero Moya»",
-            // TODO: añade tus años reales, p. ej. "2019 — 2024".
-            period: {es: "20XX — 20XX", en: "20XX — 20XX"},
+            degree: {es: "IngenierÃ­a InformÃ¡tica", en: "Computer Engineering"},
+            school: "Universidad de HolguÃ­n Â«Oscar Lucero MoyaÂ»",
+            // TODO: aÃ±ade tus aÃ±os reales, p. ej. "2019 â€” 2024".
+            period: {es: "20XX â€” 20XX", en: "20XX â€” 20XX"},
             detail: {
-                es: "Formación en algoritmia, estructuras de datos, ingeniería de software, bases de datos, redes e inteligencia artificial. Holguín, Cuba.",
-                en: "Training in algorithms, data structures, software engineering, databases, networking and artificial intelligence. Holguín, Cuba.",
+                es: "FormaciÃ³n en algoritmia, estructuras de datos, ingenierÃ­a de software, bases de datos, redes e inteligencia artificial. HolguÃ­n, Cuba.",
+                en: "Training in algorithms, data structures, software engineering, databases, networking and artificial intelligence. HolguÃ­n, Cuba.",
             },
         },
     ] satisfies EducationEntry[],
     languagesTitle: {es: "Idiomas", en: "Languages"} satisfies L,
     languages: [
         {
-            name: {es: "Español", en: "Spanish"} satisfies L,
+            name: {es: "EspaÃ±ol", en: "Spanish"} satisfies L,
             level: {es: "Nativo", en: "Native"} satisfies L,
             value: 100,
         },
         {
-            name: {es: "Inglés", en: "English"} satisfies L,
+            name: {es: "InglÃ©s", en: "English"} satisfies L,
             level: {
-                es: "B1 · Certificado por la universidad",
-                en: "B1 · Certified by the university",
+                es: "B1 Â· Certificado por la universidad",
+                en: "B1 Â· Certified by the university",
             } satisfies L,
             value: 60,
         },
     ],
-    // TODO: añade tus certificaciones cuando las tengas.
+    // TODO: aÃ±ade tus certificaciones cuando las tengas.
     certificationsTitle: {es: "Certificaciones", en: "Certifications"} satisfies L,
     certifications: [
         {
             id: "cert-english",
             name: {
-                es: "Inglés B1 — Certificación universitaria",
-                en: "English B1 — University certification",
+                es: "InglÃ©s B1 â€” CertificaciÃ³n universitaria",
+                en: "English B1 â€” University certification",
             } satisfies L,
             issuer: {
-                es: "Universidad de Holguín «Oscar Lucero Moya»",
-                en: "Universidad de Holguín «Oscar Lucero Moya»",
+                es: "Universidad de HolguÃ­n Â«Oscar Lucero MoyaÂ»",
+                en: "Universidad de HolguÃ­n Â«Oscar Lucero MoyaÂ»",
             } satisfies L,
         },
     ],
@@ -525,16 +465,16 @@ export const education = {
  * ------------------------------------------------------------------ */
 export const contact = {
     eyebrow: {es: "Contacto", en: "Contact"} satisfies L,
-    title: {es: "¿Trabajamos juntos?", en: "Shall we work together?"} satisfies L,
+    title: {es: "Â¿Trabajamos juntos?", en: "Shall we work together?"} satisfies L,
     description: {
-        es: "Estoy abierto a propuestas laborales, proyectos freelance y colaboraciones. Escríbeme y te respondo lo antes posible.",
+        es: "Estoy abierto a propuestas laborales, proyectos freelance y colaboraciones. EscrÃ­beme y te respondo lo antes posible.",
         en: "I'm open to job offers, freelance projects and collaborations. Drop me a line and I'll get back to you as soon as I can.",
     } satisfies L,
     copyEmail: {es: "Copiar correo", en: "Copy email"} satisfies L,
-    copied: {es: "¡Copiado!", en: "Copied!"} satisfies L,
+    copied: {es: "Â¡Copiado!", en: "Copied!"} satisfies L,
     cta: {es: "Enviar un correo", en: "Send an email"} satisfies L,
     downloadCv: {es: "Descargar CV", en: "Download CV"} satisfies L,
-    elseWhere: {es: "También por aquí", en: "Also around here"} satisfies L,
+    elseWhere: {es: "TambiÃ©n por aquÃ­", en: "Also around here"} satisfies L,
 };
 
 /* ------------------------------------------------------------------ *
@@ -542,11 +482,11 @@ export const contact = {
  * ------------------------------------------------------------------ */
 export const ui = {
     skipToContent: {es: "Saltar al contenido", en: "Skip to content"},
-    menu: {es: "Menú", en: "Menu"},
-    close: {es: "Cerrar menú", en: "Close menu"},
-    open: {es: "Abrir menú", en: "Open menu"},
+    menu: {es: "MenÃº", en: "Menu"},
+    close: {es: "Cerrar menÃº", en: "Close menu"},
+    open: {es: "Abrir menÃº", en: "Open menu"},
     language: {es: "Idioma", en: "Language"},
-    switchTo: {es: "Cambiar a inglés", en: "Switch to Spanish"},
+    switchTo: {es: "Cambiar a inglÃ©s", en: "Switch to Spanish"},
     theme: {es: "Tema", en: "Theme"},
     backToTop: {es: "Volver arriba", en: "Back to top"},
     builtWith: {
@@ -555,5 +495,5 @@ export const ui = {
     },
     rights: {es: "Todos los derechos reservados", en: "All rights reserved"},
     sections: {es: "Secciones", en: "Sections"},
-    contactHeading: {es: "Escríbeme", en: "Get in touch"},
+    contactHeading: {es: "EscrÃ­beme", en: "Get in touch"},
 } satisfies Record<string, L>;

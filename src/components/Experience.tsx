@@ -46,25 +46,29 @@ export function Experience() {
                 {t(entry.summary)}
               </p>
 
-              <ul className="mt-4 space-y-2.5 sm:mt-5">
-                {tl(entry.highlights).map((highlight) => (
-                  <li key={highlight} className="flex gap-3 text-sm leading-relaxed text-mist-400">
-                    <span aria-hidden className="mt-2 size-1 shrink-0 rounded-full bg-ember-500/70" />
-                    {highlight}
-                  </li>
-                ))}
-              </ul>
+              {tl(entry.highlights).length > 0 ? (
+                <ul className="mt-4 space-y-2.5 sm:mt-5">
+                  {tl(entry.highlights).map((highlight) => (
+                    <li key={highlight} className="flex gap-3 text-sm leading-relaxed text-mist-400">
+                      <span aria-hidden className="mt-2 size-1 shrink-0 rounded-full bg-ember-500/70" />
+                      {highlight}
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
 
-              <ul className="mt-5 flex flex-wrap gap-1.5 sm:mt-6 sm:gap-2">
-                {entry.stack.map((tech) => (
-                  <li
-                    key={tech}
-                    className="rounded-md border border-white/8 bg-white/[0.02] px-2.5 py-1 font-mono text-[0.6875rem] text-mist-500"
-                  >
-                    {tech}
-                  </li>
-                ))}
-              </ul>
+              {entry.stack.length > 0 ? (
+                <ul className="mt-5 flex flex-wrap gap-1.5 sm:mt-6 sm:gap-2">
+                  {entry.stack.map((tech) => (
+                    <li
+                      key={tech}
+                      className="rounded-md border border-white/8 bg-white/[0.02] px-2.5 py-1 font-mono text-[0.6875rem] text-mist-500"
+                    >
+                      {tech}
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
             </Reveal>
           </li>
         ))}
