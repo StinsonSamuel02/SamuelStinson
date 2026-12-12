@@ -164,7 +164,7 @@ export function Hero() {
                 <span className="font-mono text-[0.6875rem] leading-relaxed tracking-[0.18em] text-mist-200/90 uppercase sm:tracking-[0.2em]">
                   {profile.initials} · {t(hero.roleAlt)}
                 </span>
-                <span className="eyebrow text-ember-300">Cuba</span>
+                <span className="eyebrow text-ember-300">Uruguay</span>
               </figcaption>
             </figure>
 

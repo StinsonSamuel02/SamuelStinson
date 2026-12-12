@@ -18,7 +18,7 @@ export const profile = {
   photo: "/profile.jpg",
 
   // TODO: confirma tu ubicación o borra esta línea si prefieres no mostrarla.
-  location: { es: "Holguín, Cuba", en: "Holguín, Cuba" },
+  location: { es: "Montevideo, Uruguay", en: "Montevideo, Uruguay" },
 
   /** Cambia a false cuando dejes de buscar proyectos. */
   openToWork: true,
