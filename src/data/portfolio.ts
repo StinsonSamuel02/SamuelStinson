@@ -434,8 +434,7 @@ export const education = {
             id: "degree",
             degree: {es: "Ingeniería Informática", en: "Computer Engineering"},
             school: "Universidad de Holguín «Oscar Lucero Moya»",
-            // TODO: añade tus años reales, p. ej. "2019 — 2024".
-            period: {es: "20XX — 20XX", en: "20XX — 20XX"},
+            period: {es: "2021 — 2026", en: "2021 — 2026"},
             detail: {
                 es: "Formación en algoritmia, estructuras de datos, ingeniería de software, bases de datos, redes e inteligencia artificial. Holguín, Cuba.",
                 en: "Training in algorithms, data structures, software engineering, databases, networking and artificial intelligence. Holguín, Cuba.",
