@@ -76,7 +76,7 @@ export const navItems: NavItem[] = [
  * ------------------------------------------------------------------ */
 export const hero = {
     role: {es: "Desarrollador de Software", en: "Software Developer"} satisfies L,
-    roleAlt: {es: "Desarrollador Full-Stack", en: "Full-Stack Developer"} satisfies L,
+    roleAlt: {es: "Fullstack", en: "Fullstack"} satisfies L,
     headline: {
         es: "Desarrollo software a medida, sólido y mantenible, listo para producción.",
         en: "I build custom software — solid, maintainable, and ready for production.",
